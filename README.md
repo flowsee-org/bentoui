@@ -62,7 +62,7 @@
 
 ```bash
 # ۱. کلون ریپازیتوری
-git clone [https://github.com/flowsee-org/bentoui.git](https://github.com/flowsee-org/bentoui.git)
+git clone https://github.com/flowsee-org/bentoui.git
 cd bentoui
 
 # ۲. نصب وابستگی‌ها
@@ -70,6 +70,7 @@ npm install
 
 # ۳. اجرای محیط پیش‌نمایش محلی
 npm run dev
+```
 
 
 
@@ -97,7 +98,8 @@ npm run dev
 ### 🚀 Quick Start
 
 ```bash
-git clone [https://github.com/flowsee-org/bentoui.git](https://github.com/flowsee-org/bentoui.git)
+git clone https://github.com/flowsee-org/bentoui.git
 cd bentoui
 npm install
 npm run dev
+```
