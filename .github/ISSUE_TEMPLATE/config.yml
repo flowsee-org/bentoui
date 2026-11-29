@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 نظرسنجی و گفت‌وگو (GitHub Discussions)
+    url: https://github.com/flowsee-org/bentoui/discussions
+    about: درباره الگوهای بعدی و محصول آیندهٔ فلوسی رأی بدهید و صحبت کنید.
+  - name: 🐦 توییتر فلوسی (@flowseeir)
+    url: https://x.com/flowseeir
+    about: آخرین آپدیت‌ها و دموهای BentoUI را در X دنبال کنید.

@@ -114,6 +114,14 @@ export default function App() {
           </div>
 
           <div role="tablist" className="flex items-center gap-2">
+            <a
+              href="https://github.com/flowsee-org/bentoui/issues/new/choose?utm_source=bentoui_demo&utm_medium=header&utm_campaign=feedback"
+              target="_blank"
+              rel="noreferrer"
+              className={`${control} text-accent hover:border-accent dark:text-orange-300`}
+            >
+              {locale === 'fa' ? 'رأی به الگوهای بعدی ↗' : 'Vote Next Patterns ↗'}
+            </a>
             <button
               role="tab"
               aria-selected={viewTab === 'preview'}

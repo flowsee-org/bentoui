@@ -1,0 +1,23 @@
+name: New Pattern / پیشنهاد الگوی جدید
+description: Suggest a new Bento grid pattern, card type, or Figma/React improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: دسته‌بندی (Category)
+      options:
+        - New Bento Pattern / الگوی جدید
+        - New Card Type (Stats, Chart, Code, etc.)
+        - Figma Component / Variables
+        - Developer Experience (CLI / npm)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: توضیحات و کاربرد (Use case & details)
+      description: بگویید این الگو یا قابلیت کجا به کارتان می‌آید.
+    validations:
+      required: true

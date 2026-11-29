@@ -1,0 +1,36 @@
+name: Bug Report / گزارش باگ
+description: Report a layout, RTL/LTR, dark mode, or accessibility issue in BentoUI.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: شرح مشکل (What happened?)
+      description: توضیح کوتاه درباره باگ یا رفتار غیرمنتظره بنویسید.
+    validations:
+      required: true
+  - type: dropdown
+    id: pattern
+    attributes:
+      label: الگوی درگیر (Pattern)
+      options:
+        - Showcase (3 columns)
+        - Showcase (4 columns)
+        - Editorial
+        - Mixed
+        - Other
+  - type: dropdown
+    id: direction
+    attributes:
+      label: جهت و تم (Direction & Theme)
+      options:
+        - RTL + Light
+        - RTL + Dark
+        - LTR + Light
+        - LTR + Dark
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: مراحل بازتولید (Steps to reproduce)
+      placeholder: "1. ...\n2. ..."
