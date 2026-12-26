@@ -1,60 +1,60 @@
-# استراتژی و متن آمادهٔ لانچ BentoUI در توییتر فلوسی (`@flowseeir`)
+# BentoUI launch strategy and ready-to-post thread copy for Flowsee on X (`@flowseeir`)
 
-## ۱. سناریوی ویدیوی ۱۵ ثانیه‌ای (برای توییت اول)
-- **ثانیه ۰ تا ۳:** نمایش صفحهٔ دمو در حالت فارسی (RTL + تم روشن) روی الگوی Showcase.
-- **ثانیه ۳ تا ۶:** کلیک روی دکمهٔ **تم تیره** و سپس **چیدمان LTR** (نمایش تغییر آنی متون به انگلیسی و آینه‌شدن کامل گرید).
-- **ثانیه ۶ تا ۱۰:** سوییچ سریع بین الگوهای **Showcase → Editorial → Mixed** و **دسکتاپ چهارستونه**.
-- **ثانیه ۱۰ تا ۱۵:** کلیک روی تب **کد (Code)** و زدن دکمهٔ **کپی کد (Copy Code)** + نمایش پیام `کپی شد!`.
+## 1. Scenario for the 15-second video (for the first tweet)
+- **Seconds 0–3:** show the demo page in Persian mode (RTL + light theme) on the Showcase pattern.
+- **Seconds 3–6:** click the **Dark theme** button, then the **LTR layout** (instant switch of texts to English and full mirroring of the grid).
+- **Seconds 6–10:** quick switch between the **Showcase → Editorial → Mixed** patterns and the **four-column desktop** layout.
+- **Seconds 10–15:** click the **Code** tab, press the **Copy Code** button and show the `Copied!` message.
 
 ---
 
-## ۲. رشته‌توییت ۵ بخشی (Launch Thread)
+## 2. Five-part launch thread
 
-### توییت ۱ (قلاب بصری + معرفی + لینک‌ها)
-اکثر کیت‌های Bento Grid که تو گیت‌هاب و فیگما می‌بینیم فقط برای LTR ساخته شدن و تو فارسی همه‌چیزشون به‌هم می‌ریزه.
+### Tweet 1 (visual hook + intro + links)
+Most Bento Grid kits we see on GitHub and Figma are built for LTR only — and everything falls apart in Persian.
 
-امروز **BentoUI** رو از استودیو فلوسی منتشر کردیم:
-یک سیستم بنتو گرید متن‌باز با پشتیبانی بومی از **RTL/LTR**، **Dark/Light** و هم‌ترازی کامل بین **Figma** و **React + Tailwind v4**.
+Today we released **BentoUI** from Flowsee Studio:
+an open-source bento grid system with native **RTL/LTR**, **Dark/Light**, and full alignment between **Figma** and **React + Tailwind v4**.
 
-🔗 دموی زنده و کپی کد:
+🔗 Live demo & copy code:
 https://flowsee-org.github.io/bentoui/?utm_source=x&utm_medium=launch&utm_campaign=bentoui
 
-💻 گیت‌هاب (MIT):
+💻 GitHub (MIT):
 https://github.com/flowsee-org/bentoui?utm_source=x&utm_medium=launch&utm_campaign=bentoui
 
-🎨 فایل فیگما:
-[لینک Figma Community پس از انتشار T-05]
+🎨 Figma file:
+[Figma Community link after publication — T-05]
 
-*(ویدیوی ۱۵ ثانیه‌ای پیوست شود)*
-
----
-
-### توییت ۲ (ویژهٔ طراحان — Figma)
-برای طراحان:
-فایل فیگما با **Auto Layout واقعی**، **Figma Variables** برای هر دو مد روشن و تیره، و واریانت‌های آماده در ۳ الگوی `Showcase`، `Editorial` و `Mixed` (۳ و ۴ ستونه) طراحی شده.
-
-مستقیماً Duplicate بگیرید و تو پروژه‌های فارسی یا دوزبانه استفاده کنید.
+*(Attach the 15-second video)*
 
 ---
 
-### توییت ۳ (ویژهٔ برنامه‌نویسان — GitHub & DX)
-برای برنامه‌نویسان:
-کامپوننت‌ها کاملاً ترکیبی (`<BentoGrid>`، `<BentoCard>`، `<BentoMedia>`، `<BentoContent>`) و بدون وابستگی به پکیج‌های سنگین انیمیشن نوشته شدن.
+### Tweet 2 (for designers — Figma)
+For designers:
+the Figma file is built with **real Auto Layout**, **Figma Variables** for both light and dark modes, and ready-made variants across the 3 patterns — `Showcase`, `Editorial` and `Mixed` (3 and 4 columns).
 
-می‌تونید از تب **Code** در صفحهٔ دمو، کد TSX و CSS هر الگو رو با یک کلیک کپی کنید و مستقیم تو پروژهٔ React / Next.js بذارید.
-
----
-
-### توییت ۴ (داستان ساخت — Build in Public)
-این سیستم رو اول برای پروژه‌های خودمون تو فلوسی ساختیم؛ چون کیت استاندارد دوزبانه و RTL-first پیدا نکردیم، تصمیم گرفتیم هسته‌اش رو با لایسنس MIT باز کنیم تا همه بتونن سریع‌تر محصول بسازن.
+Duplicate it directly and use it in Persian or bilingual projects.
 
 ---
 
-### توییت ۵ (نظرسنجی و دعوت به بازخورد — Poll)
-فاز بعدی BentoUI رو دقیقاً بر اساس نیاز شما می‌سازیم. بیشتر کدومش به کارتون میاد؟ 👇
+### Tweet 3 (for developers — GitHub & DX)
+For developers:
+the components are fully composable (`<BentoGrid>`, `<BentoCard>`, `<BentoMedia>`, `<BentoContent>`) and written with zero heavy animation-package dependencies.
 
-*(نظرسنجی توییتر / Poll با ۴ گزینه):*
-1. پک کارت‌های بیشتر (آمار، چارت، کد)
-2. قالب کامل لندینگ SaaS / پورتفولیو
-3. تبدیل به کیت کامل UI فارسی
-4. بیلدر آنلاین و خروجی HTML خالص
+From the **Code** tab on the demo page you can copy the TSX and CSS of every pattern with one click and drop it straight into your React / Next.js project.
+
+---
+
+### Tweet 4 (build story — Build in Public)
+We built this system first for our own projects at Flowsee; because we couldn't find a standard bilingual, RTL-first kit, we decided to open-source its core under the MIT license so everyone can ship products faster.
+
+---
+
+### Tweet 5 (poll & feedback invitation)
+The next phase of BentoUI is built exactly around your needs. Which would you use most? 👇
+
+*(X poll with 4 options):*
+1. A bigger card pack (stats, charts, code)
+2. A complete SaaS landing / portfolio template
+3. Conversion into a full Persian UI kit
+4. An online builder with pure HTML export
