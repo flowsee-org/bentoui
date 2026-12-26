@@ -5,10 +5,10 @@
 <br /><br />
 
 # BentoUI 🍱
-### کیت چیدمان‌های مدرن Bento Grid برای React، تایپ‌اسکریپت و Tailwind CSS 4
+### A modern Bento Grid layout kit for React, TypeScript and Tailwind CSS 4
 
 <p align="center">
-  <b>توسعه‌یافته بر پایه دیزاین‌سیستم استودیو فلوسی · پشتیبانی بومی از راست‌چین (RTL) · واکنش‌گرایی مهندسی‌شده</b>
+  <b>Extracted from the Flowsee design system · Native RTL support · Engineered responsiveness</b>
 </p>
 
 <!-- Badges with Flowsee Orange (#fe5400) -->
@@ -30,76 +30,49 @@
 
 <!-- Action Links -->
 <p align="center">
-  <a href="https://flowsee-org.github.io/bentoui/"><b>مشاهده پیش‌نمایش زنده</b></a> •
-  <a href="https://github.com/flowsee-org/bentoui/issues"><b>ثبت بازخورد و باگ</b></a> •
-  <a href="#english-documentation"><b>English Doc</b></a>
+  <a href="https://flowsee-org.github.io/bentoui/"><b>Live preview</b></a> •
+  <a href="https://github.com/flowsee-org/bentoui/issues"><b>Report feedback & bugs</b></a>
 </p>
 
 </div>
 
 ---
 
-## 📌 معرفی و ویژگی‌ها
+## 📌 Overview & Features
 
-چیدمان‌های **Bento Grid** استاندارد طلایی معرفی محصولات مدرن، صفحات لندینگ SaaS و پورتفولیوهای بین‌المللی هستند؛ اما پیاده‌سازی گرید‌های نامتقارن، رفتار ریسپانسیو بی‌نقص و به‌ویژه **راست‌چین‌سازی (RTL)** دقیق آن‌ها در فرانت‌اند معمولاً ساعت‌ها زمان می‌برد.
+Bento Grid layouts are the gold standard for introducing modern products, SaaS landing pages and international portfolios — yet implementing asymmetric grids with flawless responsive behavior, and **precise RTL mirroring** above all, usually takes hours of front-end work.
 
-**BentoUI** حاصل استخراج الگوهای واقعی دیزاین‌سیستم [استودیو فلوسی (Flowsee)](https://flowsee.ir) است تا بدون شروع از صفر، ترکیب‌های بصری چشم‌نواز با تایپ‌اسکریپت و نسل جدید **Tailwind CSS 4** بسازید.
+**BentoUI** is extracted from real patterns in the [Flowsee](https://flowsee.ir) design system, so you can build striking visual compositions with TypeScript and the new **Tailwind CSS 4** without starting from scratch.
 
-### ✨ داخل کیت چه چیزهایی هست؟
+### ✨ What's inside the kit
 
-- **۳ ترکیب آماده معماری‌شده:**
-  - `Showcase`: ترکیب ویترینی برای نمایش فیچرهای کلیدی و کارت قهرمان (Hero Card) با قابلیت سوئیچ بین ۳ و ۴ ستون در دسکتاپ.
-  - `Editorial`: چیدمان مقاله‌محور و داستان‌گویی محصول برای پورتفولیو و استوری‌تلینگ.
-  - `Mixed`: ترکیب متعادل تصویر و متن با ریتم بصری ناهمگن.
-- **پشتیبانی بومی از RTL و LTR:** بدون باگ چینش آیکون‌ها و فلش‌های جهت‌دار در زبان‌های فارسی و عربی.
-- **تم دوگانه Dark / Light:** پالت رنگی خنثی و بدون وابستگی، آماده تطبیق با هویت برند شما.
-- **کامپوننت‌های ماژولار React + TypeScript:** دریافت داده‌ها با پراپ‌های کاملاً تایپ‌شده (Typed Props).
-- **صفر وابستگی خارجی حجیم:** بدون نیاز به پکیج‌های انیمیشن سنگین، صرفاً با قدرت گرید مدرن CSS و Tailwind 4.
-
----
-
-### 🚀 شروع سریع
-
-```bash
-# ۱. کلون ریپازیتوری
-git clone https://github.com/flowsee-org/bentoui.git
-cd bentoui
-
-# ۲. نصب وابستگی‌ها
-npm install
-
-# ۳. اجرای محیط پیش‌نمایش محلی
-npm run dev
-```
-
-
-
-
-
-
-
-
-
+- **3 curated, production-ready compositions:**
+  - `Showcase`: a hero-card driven layout for key features, switchable between 3 and 4 desktop columns.
+  - `Editorial`: an article-led, product-storytelling layout for portfolios.
+  - `Mixed`: a balanced image-and-text composition with an asymmetric visual rhythm.
+- **Native RTL & LTR support:** pixel-true layout mirroring, with icons and directional arrows behaving correctly in Persian, Arabic and English.
+- **Dark / Light themes:** a neutral, dependency-free palette ready to adapt to your brand identity.
+- **Modular React + TypeScript components:** data passed through fully typed props.
+- **Zero heavy external dependencies:** built on modern CSS Grid and Tailwind 4 alone — no bulky animation libraries.
 
 ---
-
-## English Documentation
-
-**BentoUI** is an opinionated, production-ready Bento Grid kit built with React, TypeScript, and Tailwind CSS 4. Crafted around [Flowsee](https://flowsee.ir)'s design tokens, it offers plug-and-play asymmetric grid compositions with built-in bidirectional (RTL/LTR) support.
-
-### ✨ Key Features
-
-- **3 Curated Grid Patterns:** `showcase` (supports 3 or 4 desktop columns), `editorial`, and `mixed`.
-- **First-class RTL & LTR Support:** Flawless layout mirroring for Persian, Arabic, and English typography.
-- **Tailwind CSS 4 Ready:** Leveraging the modern CSS-first engine and modern grid layout properties.
-- **Clean Architecture:** Zero bloat, no external animation libraries required.
-- **Dark & Light Modes:** Seamless switching using Tailwind container classes.
 
 ### 🚀 Quick Start
 
 ```bash
+# 1. Clone the repository
 git clone https://github.com/flowsee-org/bentoui.git
 cd bentoui
+
+# 2. Install dependencies
 npm install
+
+# 3. Run the local preview
 npm run dev
 ```
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
